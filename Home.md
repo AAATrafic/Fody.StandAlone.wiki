@@ -1,6 +1,7 @@
 Welcome to the Fody.StandAlone wiki!
 
 You can use Fody.StandAlone in a post build event to weave thirdparty assembly as shown in the ThirdPartyWrapper.sln sample.
+
 Installing Fody.StandAlone NuGet package will download Fody.StandAlone.exe in the tools package folder(E.g : packages\Fody.StandAlone.X.Y.Z\tools).
 
 Postbuild event sample : 
